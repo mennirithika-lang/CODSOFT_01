@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TITANIC SURVIVAL PREDICTION
 
 This project trains a model to predict whether a passenger survived the Titanic.
@@ -41,3 +42,7 @@ Model and artifacts
 Notes
 
 - This repository uses a simple preprocessing pipeline and a Random Forest classifier as a baseline. Improve features, try cross-validation, and tune hyperparameters for better performance.
+=======
+# CODSOFT
+The Project
+>>>>>>> bc9e6c4dde4d7038fdd98a254a9295dd7adc08ff
