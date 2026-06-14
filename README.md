@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # TITANIC SURVIVAL PREDICTION
 
 This project trains a model to predict whether a passenger survived the Titanic.
@@ -7,10 +6,14 @@ Quick start
 
 1. Create a Python environment and install dependencies:
 
-```bash
+```powershell
 python -m venv .venv
-# On Windows:
-.venv\Scripts\activate
+# On Windows (PowerShell):
+.\.venv\Scripts\Activate.ps1
+# If script execution is disabled:
+#   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+# On Windows (cmd.exe):
+#   .venv\Scripts\activate.bat
 # On macOS / Linux:
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -42,7 +45,4 @@ Model and artifacts
 Notes
 
 - This repository uses a simple preprocessing pipeline and a Random Forest classifier as a baseline. Improve features, try cross-validation, and tune hyperparameters for better performance.
-=======
-# CODSOFT
-The Project
->>>>>>> bc9e6c4dde4d7038fdd98a254a9295dd7adc08ff
+
